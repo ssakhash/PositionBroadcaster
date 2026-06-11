@@ -1,0 +1,10 @@
+.DS_Store
+.swiftpm/
+Packages/*/.build/
+Config/LocalSecrets.xcconfig
+Config/LocalSecrets/
+Config/*.local.xcconfig
+Vendor.noindex/
+PositionBroadcaster.xcodeproj/xcuserdata/
+PositionBroadcaster.xcodeproj/project.xcworkspace/xcuserdata/
+PositionBroadcaster.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/configuration/

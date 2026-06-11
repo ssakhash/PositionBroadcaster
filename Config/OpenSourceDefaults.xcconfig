@@ -1,0 +1,9 @@
+#include? "LocalSecrets.xcconfig"
+
+// Tracked defaults stay empty on purpose. Each developer fills these through
+// Config/LocalSecrets.xcconfig, which is ignored by git.
+PB_MQTT_ENDPOINT =
+PB_MQTT_TOPIC =
+PB_CLIENT_CERT_FILE =
+PB_PRIVATE_KEY_FILE =
+PB_ROOT_CA_FILE =

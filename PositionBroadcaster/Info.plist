@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleDisplayName</key>
+	<string>Position Broadcaster</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Position Broadcaster uses your precise location to capture ground-truth GPS and continue publishing in the background while a session is active.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Position Broadcaster needs your precise location to capture latitude, longitude, and altitude while a session is active.</string>
+	<key>NSLocationTemporaryUsageDescriptionDictionary</key>
+	<dict>
+		<key>GroundTruthPositionStreaming</key>
+		<string>Position Broadcaster requests precise location so the captured ground-truth data is accurate enough for later post-processing.</string>
+	</dict>
+	<key>PositionBroadcasterClientCertificateFile</key>
+	<string>$(PB_CLIENT_CERT_FILE)</string>
+	<key>PositionBroadcasterMQTTEndpoint</key>
+	<string>$(PB_MQTT_ENDPOINT)</string>
+	<key>PositionBroadcasterMQTTTopic</key>
+	<string>$(PB_MQTT_TOPIC)</string>
+	<key>PositionBroadcasterPrivateKeyFile</key>
+	<string>$(PB_PRIVATE_KEY_FILE)</string>
+	<key>PositionBroadcasterRootCAFile</key>
+	<string>$(PB_ROOT_CA_FILE)</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>

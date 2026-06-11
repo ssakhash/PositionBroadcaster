@@ -1,0 +1,24 @@
+{
+  "originHash" : "1c6a6947fe53603741a2e33ac64321cdde87393ad47543b2714a1d99e61ae4e7",
+  "pins" : [
+    {
+      "identity" : "aws-crt-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/awslabs/aws-crt-swift.git",
+      "state" : {
+        "revision" : "ca17709eacb840a8e3d1c59e11c805302170fbc6",
+        "version" : "0.62.0"
+      }
+    },
+    {
+      "identity" : "aws-iot-device-sdk-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/aws/aws-iot-device-sdk-swift.git",
+      "state" : {
+        "revision" : "d3a39087eefdda4474bda7a31a510d955b6b14ae",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

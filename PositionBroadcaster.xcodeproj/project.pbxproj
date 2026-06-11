@@ -1,0 +1,440 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA1000010000000000000001 /* PositionBroadcasterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000010000000000000001 /* PositionBroadcasterApp.swift */; };
+		AA1000020000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000020000000000000001 /* ContentView.swift */; };
+		AA1000030000000000000001 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000030000000000000001 /* AppViewModel.swift */; };
+		AA1000040000000000000001 /* LocationStreamService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000040000000000000001 /* LocationStreamService.swift */; };
+		AA1000050000000000000001 /* MQTTConnectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000050000000000000001 /* MQTTConnectionService.swift */; };
+		AA1000060000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA2000070000000000000001 /* Assets.xcassets */; };
+		AA10000A0000000000000001 /* AwsIotDeviceSdkSwift in Frameworks */ = {isa = PBXBuildFile; productRef = AA7000010000000000000001 /* AwsIotDeviceSdkSwift */; };
+		AA10000B0000000000000001 /* PositionBroadcasterCore in Frameworks */ = {isa = PBXBuildFile; productRef = AA7000020000000000000001 /* PositionBroadcasterCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA2000000000000000000001 /* PositionBroadcaster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PositionBroadcaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA2000010000000000000001 /* PositionBroadcasterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PositionBroadcasterApp.swift; sourceTree = "<group>"; };
+		AA2000020000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA2000030000000000000001 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		AA2000040000000000000001 /* LocationStreamService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationStreamService.swift; sourceTree = "<group>"; };
+		AA2000050000000000000001 /* MQTTConnectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MQTTConnectionService.swift; sourceTree = "<group>"; };
+		AA2000060000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA2000070000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA20000B0000000000000001 /* OpenSourceDefaults.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = OpenSourceDefaults.xcconfig; sourceTree = "<group>"; };
+		AA20000C0000000000000001 /* LocalSecrets.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = LocalSecrets.example.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA3000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA10000A0000000000000001 /* AwsIotDeviceSdkSwift in Frameworks */,
+				AA10000B0000000000000001 /* PositionBroadcasterCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA4000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				AA4000010000000000000001 /* PositionBroadcaster */,
+				AA4000030000000000000001 /* Config */,
+				AA4000020000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA4000010000000000000001 /* PositionBroadcaster */ = {
+			isa = PBXGroup;
+			children = (
+				AA2000010000000000000001 /* PositionBroadcasterApp.swift */,
+				AA2000020000000000000001 /* ContentView.swift */,
+				AA2000030000000000000001 /* AppViewModel.swift */,
+				AA2000040000000000000001 /* LocationStreamService.swift */,
+				AA2000050000000000000001 /* MQTTConnectionService.swift */,
+				AA2000060000000000000001 /* Info.plist */,
+				AA2000070000000000000001 /* Assets.xcassets */,
+			);
+			path = PositionBroadcaster;
+			sourceTree = "<group>";
+		};
+		AA4000020000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA2000000000000000000001 /* PositionBroadcaster.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA4000030000000000000001 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				AA20000B0000000000000001 /* OpenSourceDefaults.xcconfig */,
+				AA20000C0000000000000001 /* LocalSecrets.example.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA5000000000000000000001 /* PositionBroadcaster */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA6000030000000000000001 /* Build configuration list for PBXNativeTarget "PositionBroadcaster" */;
+			buildPhases = (
+				AA3000010000000000000001 /* Sources */,
+				AA3000000000000000000001 /* Frameworks */,
+				AA3000020000000000000001 /* Resources */,
+				AA3000030000000000000001 /* Stage Local Secrets */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PositionBroadcaster;
+			packageProductDependencies = (
+				AA7000010000000000000001 /* AwsIotDeviceSdkSwift */,
+				AA7000020000000000000001 /* PositionBroadcasterCore */,
+			);
+			productName = PositionBroadcaster;
+			productReference = AA2000000000000000000001 /* PositionBroadcaster.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA6000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					AA5000000000000000000001 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = AA6000020000000000000001 /* Build configuration list for PBXProject "PositionBroadcaster" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA4000000000000000000001;
+			packageReferences = (
+				AA7000030000000000000001 /* XCRemoteSwiftPackageReference "aws-iot-device-sdk-swift" */,
+				AA7000050000000000000001 /* XCRemoteSwiftPackageReference "aws-crt-swift" */,
+				AA7000040000000000000001 /* XCLocalSwiftPackageReference "Packages/PositionBroadcasterCore" */,
+			);
+			productRefGroup = AA4000020000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA5000000000000000000001 /* PositionBroadcaster */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA3000020000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000060000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		AA3000030000000000000001 /* Stage Local Secrets */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Config/LocalSecrets.xcconfig",
+				"$(SRCROOT)/Config/LocalSecrets",
+			);
+			name = "Stage Local Secrets";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Secrets/.staged-local-secrets",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "sh \"$SRCROOT/Scripts/stage-local-secrets.sh\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA3000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000020000000000000001 /* ContentView.swift in Sources */,
+				AA1000010000000000000001 /* PositionBroadcasterApp.swift in Sources */,
+				AA1000030000000000000001 /* AppViewModel.swift in Sources */,
+				AA1000040000000000000001 /* LocationStreamService.swift in Sources */,
+				AA1000050000000000000001 /* MQTTConnectionService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA6000040000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA6000050000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA6000060000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA20000B0000000000000001 /* OpenSourceDefaults.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 774YAF49ZX;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PositionBroadcaster/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.positionbroadcaster.ios;
+				PRODUCT_NAME = PositionBroadcaster;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA6000070000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA20000B0000000000000001 /* OpenSourceDefaults.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 774YAF49ZX;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PositionBroadcaster/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.positionbroadcaster.ios;
+				PRODUCT_NAME = PositionBroadcaster;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA6000020000000000000001 /* Build configuration list for PBXProject "PositionBroadcaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA6000040000000000000001 /* Debug */,
+				AA6000050000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA6000030000000000000001 /* Build configuration list for PBXNativeTarget "PositionBroadcaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA6000060000000000000001 /* Debug */,
+				AA6000070000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AA7000040000000000000001 /* XCLocalSwiftPackageReference "Packages/PositionBroadcasterCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PositionBroadcasterCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA7000030000000000000001 /* XCRemoteSwiftPackageReference "aws-iot-device-sdk-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aws/aws-iot-device-sdk-swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+		AA7000050000000000000001 /* XCRemoteSwiftPackageReference "aws-crt-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/awslabs/aws-crt-swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.62.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA7000010000000000000001 /* AwsIotDeviceSdkSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA7000030000000000000001 /* XCRemoteSwiftPackageReference "aws-iot-device-sdk-swift" */;
+			productName = AwsIotDeviceSdkSwift;
+		};
+		AA7000020000000000000001 /* PositionBroadcasterCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA7000040000000000000001 /* XCLocalSwiftPackageReference "Packages/PositionBroadcasterCore" */;
+			productName = PositionBroadcasterCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AA6000000000000000000001 /* Project object */;
+}
